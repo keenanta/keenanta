@@ -40,7 +40,7 @@ I enjoy designing, developing, and implementing digital solutions that solve rea
 **Frameworks & Libraries**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=laravel,codeigniter,flutter,bootstrap,tailwind" />
+  <img src="https://skillicons.dev/icons?i=laravel,flutter,bootstrap,tailwind" />
 </p>
 
 **Database & Development Tools**
