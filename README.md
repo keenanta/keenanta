@@ -69,16 +69,6 @@ I enjoy designing, developing, and implementing digital solutions that solve rea
 
 ---
 
-## 🐍 Contribution Activity
-
-<div align="center">
-
-![GitHub Contribution Snake](https://raw.githubusercontent.com/keenanta/keenanta/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
----
-
 ## 🤝 Let's Connect
 
 I'm always open to discussing technology, software engineering, collaboration, and exciting projects.
